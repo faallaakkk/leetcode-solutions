@@ -10,8 +10,9 @@
 A portfolio of eight beginner-level LeetCode practice problems. Each problem has
 a write-up describing its approach and complexity, a C solution, and two
 documented example test cases. The 16 documented examples were run locally
-with GCC in C99 mode. LeetCode submission results and acceptance screenshots
-are intentionally not claimed here.
+with GCC in C99 mode. All eight problems have been submitted to LeetCode and
+received Accepted results. Genuine Accepted screenshots are organised by topic
+under `screenshots/`.
 
 ## Table of contents
 
@@ -50,14 +51,16 @@ are intentionally not claimed here.
 
 Two representative input/output cases for each problem are listed in the
 corresponding write-up. All 16 were run locally with GCC in C99 mode. See each
-problem's **Local test cases** section. This does not indicate that solutions
-were submitted to LeetCode.
+problem's **Local test cases** section.
 
 ## Accepted screenshots
 
-Place your own genuine LeetCode **Accepted** screenshots in
-[`screenshots/`](screenshots/). See [screenshots/README.md](screenshots/README.md)
-for suggested filenames. No screenshots are included yet.
+All eight problems have LeetCode **Accepted** submissions. Genuine Accepted
+screenshots are stored in the matching topic folders:
+
+- [Arrays and strings (5 screenshots)](screenshots/arrays-strings/)
+- [Basic algorithms (2 screenshots)](screenshots/basic-algorithms/)
+- [Stacks (1 screenshot)](screenshots/stacks/)
 
 ## Technologies and tools
 
