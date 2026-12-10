@@ -1,1 +1,66 @@
-# leetcode-solutions
+# LeetCode Practice & Portfolio
+
+## Student
+
+- **Name:** Falak Sohaib
+- **SRN:** R25EQ022
+
+## Project description
+
+A portfolio of eight beginner-level LeetCode practice problems. Each problem has
+a write-up describing its approach and complexity, a C solution, and two
+documented example test cases. The 16 documented examples were run locally
+with GCC in C99 mode. LeetCode submission results and acceptance screenshots
+are intentionally not claimed here.
+
+## Table of contents
+
+- [Arrays and strings](#arrays-and-strings)
+- [Basic algorithms](#basic-algorithms)
+- [Stacks](#stacks)
+- [Progress tracker](PROGRESS.md)
+- [Local test cases](#local-test-cases)
+- [Accepted screenshots](#accepted-screenshots)
+- [Technologies and tools](#technologies-and-tools)
+
+## Arrays and strings
+
+| Problem | Documentation | C solution |
+| --- | --- | --- |
+| Two Sum | [Write-up](arrays-strings/01-two-sum.md) | [Source](arrays-strings/01-two-sum.c) |
+| Reverse String | [Write-up](arrays-strings/02-reverse-string.md) | [Source](arrays-strings/02-reverse-string.c) |
+| Valid Anagram | [Write-up](arrays-strings/03-valid-anagram.md) | [Source](arrays-strings/03-valid-anagram.c) |
+| Best Time to Buy and Sell Stock | [Write-up](arrays-strings/04-best-time-to-buy-and-sell-stock.md) | [Source](arrays-strings/04-best-time-to-buy-and-sell-stock.c) |
+| Longest Common Prefix | [Write-up](arrays-strings/05-longest-common-prefix.md) | [Source](arrays-strings/05-longest-common-prefix.c) |
+
+## Basic algorithms
+
+| Problem | Documentation | C solution |
+| --- | --- | --- |
+| Binary Search | [Write-up](basic-algorithms/06-binary-search.md) | [Source](basic-algorithms/06-binary-search.c) |
+| Move Zeroes | [Write-up](basic-algorithms/07-move-zeroes.md) | [Source](basic-algorithms/07-move-zeroes.c) |
+
+## Stacks
+
+| Problem | Documentation | C solution |
+| --- | --- | --- |
+| Valid Parentheses | [Write-up](stacks/08-valid-parentheses.md) | [Source](stacks/08-valid-parentheses.c) |
+
+## Local test cases
+
+Two representative input/output cases for each problem are listed in the
+corresponding write-up. All 16 were run locally with GCC in C99 mode. See each
+problem's **Local test cases** section. This does not indicate that solutions
+were submitted to LeetCode.
+
+## Accepted screenshots
+
+Place your own genuine LeetCode **Accepted** screenshots in
+[`screenshots/`](screenshots/). See [screenshots/README.md](screenshots/README.md)
+for suggested filenames. No screenshots are included yet.
+
+## Technologies and tools
+
+- **Language:** C (C99-compatible source)
+- **Platform:** LeetCode
+- **Tools:** Git and a C compiler such as GCC or Clang

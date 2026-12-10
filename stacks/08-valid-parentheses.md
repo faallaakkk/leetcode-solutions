@@ -11,3 +11,15 @@ I used a stack to check whether the brackets are properly balanced. Opening brac
 
 ### Notes
 Learned how stacks follow the Last In, First Out (LIFO) principle and help validate balanced parentheses.
+
+### Beginner-friendly logic
+Save each opening bracket on a stack. When a closing bracket appears, it must
+match the most recently saved opening bracket; otherwise the string is invalid.
+The string is valid only if no unmatched opening brackets remain at the end.
+
+### Local test cases
+- `s = "()[]{}"` -> `true`
+- `s = "(]"` -> `false`
+
+Both examples passed local tests using GCC in C99 mode. LeetCode acceptance
+has not been recorded.
